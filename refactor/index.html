@@ -13,20 +13,7 @@
     a { color: #7aa2f7; text-decoration: none; font-weight: 600; }
   </style>
   <script>
-    (async function() {
-      const fallbackUrl = "https://mapping-snow-instant-camp.trycloudflare.com";
-      try {
-        const res = await fetch("https://raw.githubusercontent.com/hathai2k2/heal-lyTuan/master/refactor/url.txt?t=" + Date.now(), { cache: "no-store" });
-        if (res.ok) {
-          const liveUrl = (await res.text()).trim();
-          if (liveUrl.startsWith("https://")) {
-            window.location.replace(liveUrl);
-            return;
-          }
-        }
-      } catch (e) {}
-      window.location.replace(fallbackUrl);
-    })();
+    window.location.replace("https://mapping-snow-instant-camp.trycloudflare.com");
   </script>
   <noscript>
     <meta http-equiv="refresh" content="0; url=https://mapping-snow-instant-camp.trycloudflare.com">
